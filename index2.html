@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Explorer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        header {
+            background-color: #073b4c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #06a6a6;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .hero {
+            background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1400");
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+            box-sizing: border-box;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .btn {
+            background-color: #ff6b35;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        h2 {
+            text-align: center;
+            color: #073b4c;
+        }
+
+        .places {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 280px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #999;
+            text-align: center;
+            padding-bottom: 20px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #06a6a6;
+        }
+
+        .card p {
+            padding: 0 10px;
+        }
+
+        .booking {
+            background-color: #dff6f0;
+            padding: 30px;
+            text-align: center;
+        }
+
+        input, select {
+            padding: 12px;
+            margin: 10px;
+            width: 230px;
+            border: 1px solid #06a6a6;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #ff6b35;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #073b4c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 TRAVEL EXPLORER</h1>
+        <p>Discover Beautiful Places Around The World</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero" id="home">
+        <h1>Explore The World!</h1>
+        <p>Adventure is waiting for you.</p>
+        <a href="#destinations" class="btn">
+            Explore Now
+        </a>
+    </div>
+
+    <h2 id="destinations">✨ Popular Destinations</h2>
+
+    <div class="places">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600"
+            alt="Italy">
+            <h3>Italy</h3>
+            <p>Enjoy beautiful cities, culture and delicious food.</p>
+            <h3>₹15,000</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+            alt="Maldives">
+            <h3>Maldives</h3>
+            <p>Relax on beautiful beaches and enjoy blue oceans.</p>
+            <h3>₹20,000</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+            alt="Mountains">
+            <h3>Switzerland</h3>
+            <p>Experience beautiful mountains and snowfall.</p>
+            <h3>₹35,000</h3>
+        </div>
+
+    </div>
+
+    <div class="booking" id="booking">
+
+        <h2>🎒 Book Your Dream Trip</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <br>
+
+            <select required>
+                <option value="">Choose Destination</option>
+                <option>Italy</option>
+                <option>Maldives</option>
+                <option>Switzerland</option>
+            </select>
+
+            <input type="date" required>
+            <br>
+
+            <button type="submit">Book Your Trip</button>
+        </form>
+
+    </div>
+
+    <footer id="contact">
+        <h3>Travel Explorer 🌍</h3>
+        <p>Email: travelexplorer@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>© 2026 Travel Explorer. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
